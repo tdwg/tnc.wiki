@@ -4,13 +4,14 @@
 **pm:** Rich Pyle, Markus Doering, Greg Whitbread, Niels Klazenga
 
 ## Core members:
-Aaron Wilton
-Stan Blum
-Greg Whitbread
-Nico Franz
-Steve Baskauf
-Richard Pyle
-Markus Döring
+
+- Aaron Wilton
+- Stan Blum
+- Greg Whitbread
+- Nico Franz
+- Steve Baskauf
+- Richard Pyle
+- Markus Döring
 
 ## Goals
 From Niel’s email to TDWG lists Sep 5, 2018 (originally from ‘Names for Biodiversity’ workshop discussion document)
