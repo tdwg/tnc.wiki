@@ -2,6 +2,7 @@
 
 - **May 7, 9 pm UTC meeting:** Steve Baskauf, Anne Fuchs, Jeff Gerbracht,
   Niels Klazenga, Cam Webb, Greg Whitbread.
+  **May 8, 8 am UTC meeting:** Anne Fuchs, Niels Klazenga, Greg Whitbread
 
 ## Items from previous meetings
 
@@ -57,3 +58,11 @@ We confirmed the properties of the Relationship class (not the name of the class
 which needs further discussion).
 
 Next meeting we will commence discussing the relationship types.
+
+## Second meeting
+
+At the second meeting, all participants having been in the first meeting, we
+discussed various things, not necessarily all taxonomic-name-related. We agreed
+it would be nice to try to set up a Semantic MediaWiki site to manage the
+(development of the) standard and the examples; see if that works better than the
+current Google Doc and Sheets.
