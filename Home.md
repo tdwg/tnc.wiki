@@ -2,7 +2,7 @@
 
 Meeting notes (in descending chronological order):
 
-- [Teleconference 26–27 May](https://github.com/tdwg/tnc/wiki/Teleconference-24-25-May-2019)
+- [Teleconference 26–27 May 2020](https://github.com/tdwg/tnc/wiki/Teleconference-26-27-May-2020)
 
 - [Teleconference 24–25 September 2019](https://github.com/tdwg/tnc/wiki/Teleconference-24-25-September-2019)
 
