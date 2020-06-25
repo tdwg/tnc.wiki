@@ -24,7 +24,7 @@ Two important things that have been discussed in the TNC recently and that are o
 
 We agreed on a timeline of 12 months for finalising the specification and another six months for additional documentation. We are keeping TDWG 2021 in our sight, even though that is less than 18 months away and we will probably not be able to complete all the work before that.
 
-It was observed that finding a review manager has been one of the biggest hurdles in getting new standards or major versions ratified. Jonathan suggested that we line up the reviewers from the outset and have them provide feedback periodically during the development of the specification. This suggestion was accepted by acclamation. We will be inviting reviewers from some major stakeholders like Catalogue of Life and Plazi, as well as some independent subject experts. The whole process should be very transparent.
+Jonathan suggested that we line up reviewers from the outset and have them provide feedback periodically during the development of the specification. This suggestion was accepted by acclamation. We will be inviting reviewers from some major stakeholders like Catalogue of Life and Plazi, as well as some independent subject experts. The whole process should be very transparent.
 
 We agreed to have a first draft of the Task Group charter ready for the next meeting.
 
